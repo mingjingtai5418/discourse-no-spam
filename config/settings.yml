@@ -1,0 +1,105 @@
+aliyun_moderation_enabled:
+  default: false
+  type: bool
+  description: '启用阿里云内容审核插件'
+
+aliyun_access_key_id:
+  default: ''
+  type: string
+  description: '阿里云 AccessKey ID'
+
+aliyun_access_key_secret:
+  default: ''
+  type: string
+  secret: true
+  description: '阿里云 AccessKey Secret'
+
+aliyun_endpoint:
+  default: 'green.cn-shanghai.aliyuncs.com'
+  type: string
+  description: '阿里云服务接入地址，例如 green.cn-shanghai.aliyuncs.com'
+
+aliyun_service_type:
+  default: 'comment'
+  type: string
+  description: '审核服务类型：comment（评论审核）、post（帖子审核）、image（图片审核）'
+
+aliyun_check_on_edit:
+  default: true
+  type: bool
+  description: '帖子编辑时也进行审核'
+
+aliyun_threshold_porn:
+  default: 0.8
+  type: float
+  description: '色情内容置信度阈值 (0.0-1.0)，超过此值将触发审核动作'
+
+aliyun_threshold_terrorism:
+  default: 0.7
+  type: float
+  description: '暴恐内容置信度阈值 (0.0-1.0)，超过此值将触发审核动作'
+
+aliyun_threshold_political:
+  default: 0.7
+  type: float
+  description: '涉政内容置信度阈值 (0.0-1.0)，超过此值将触发审核动作'
+
+aliyun_threshold_ad:
+  default: 0.75
+  type: float
+  description: '广告内容置信度阈值 (0.0-1.0)，超过此值将触发审核动作'
+
+aliyun_threshold_contraband:
+  default: 0.75
+  type: float
+  description: '违禁内容置信度阈值 (0.0-1.0)，超过此值将触发审核动作'
+
+aliyun_action_on_violation:
+  default: 'flag'
+  type: enum
+  choices:
+    - 'flag'
+    - 'queue'
+    - 'block'
+    - 'warn'
+  description: '违规时的处理动作：flag（标记待审）、queue（放入审核队列）、block（直接拦截）、warn（仅警告用户）'
+
+aliyun_block_message:
+  default: '您的内容包含违规信息，请修改后重试。'
+  type: string
+  description: '当内容被拦截时显示给用户的提示消息'
+
+aliyun_warn_message:
+  default: '警告：系统检测到您的内容可能包含违规信息，请确认是否仍然要发布。'
+  type: string
+  description: '警告模式下显示给用户的提示消息'
+
+aliyun_moderation_delay:
+  default: 0
+  type: integer
+  description: '审核请求延迟执行的时间（秒），用于避免内容尚未完全发布就进行审核'
+
+aliyun_auto_recheck_interval:
+  default: 300
+  type: integer
+  description: '自动重新检查待审核内容的时间间隔（秒）'
+
+aliyun_log_api_calls:
+  default: true
+  type: bool
+  description: '是否记录阿里云 API 调用日志'
+
+aliyun_exempt_trust_level:
+  default: '3'
+  type: integer
+  description: '信任等级大于等于此值的用户将跳过审核（0-4）'
+
+aliyun_exempt_groups:
+  default: ''
+  type: list
+  description: '跳过审核的用户组 ID 列表，逗号分隔'
+
+aliyun_review_after_flag:
+  default: true
+  type: bool
+  description: '当帖子被标记后，是否自动放入审核队列等待版主决策'

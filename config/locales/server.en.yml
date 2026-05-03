@@ -1,0 +1,65 @@
+en:
+  site_settings:
+    aliyun_moderation_enabled: "Enable Aliyun Content Moderation"
+    aliyun_access_key_id: "Aliyun AccessKey ID"
+    aliyun_access_key_secret: "Aliyun AccessKey Secret"
+    aliyun_endpoint: "Aliyun Service Endpoint"
+    aliyun_service_type: "Service Type"
+    aliyun_check_on_edit: "Check on Post Edit"
+    aliyun_threshold_porn: "Porn Content Threshold"
+    aliyun_threshold_terrorism: "Terrorism Content Threshold"
+    aliyun_threshold_political: "Political Content Threshold"
+    aliyun_threshold_ad: "Advertising Content Threshold"
+    aliyun_threshold_contraband: "Contraband Content Threshold"
+    aliyun_action_on_violation: "Action on Violation"
+    aliyun_block_message: "Block Message"
+    aliyun_warn_message: "Warning Message"
+    aliyun_moderation_delay: "Moderation Delay (seconds)"
+    aliyun_auto_recheck_interval: "Auto Recheck Interval (seconds)"
+    aliyun_log_api_calls: "Log API Calls"
+    aliyun_exempt_trust_level: "Exempt Trust Level"
+    aliyun_exempt_groups: "Exempt Groups"
+    aliyun_review_after_flag: "Review After Flag"
+
+  aliyun_moderation:
+    violation_message: "Content moderation failed: potentially violating content detected (%{types})"
+    blocked_post: "Your post has been blocked due to potential policy violations."
+    flagged_for_review: "Your post has been flagged for review by moderators."
+
+  moderation_queue:
+    aliyun_moderation:
+      title: "Aliyun Moderation Review"
+      description: "This post was flagged by Aliyun Content Moderation API"
+
+zh_CN:
+  site_settings:
+    aliyun_moderation_enabled: "启用阿里云内容审核插件"
+    aliyun_access_key_id: "阿里云 AccessKey ID"
+    aliyun_access_key_secret: "阿里云 AccessKey Secret"
+    aliyun_endpoint: "阿里云服务接入地址"
+    aliyun_service_type: "审核服务类型"
+    aliyun_check_on_edit: "帖子编辑时也进行审核"
+    aliyun_threshold_porn: "色情内容置信度阈值"
+    aliyun_threshold_terrorism: "暴恐内容置信度阈值"
+    aliyun_threshold_political: "涉政内容置信度阈值"
+    aliyun_threshold_ad: "广告内容置信度阈值"
+    aliyun_threshold_contraband: "违禁内容置信度阈值"
+    aliyun_action_on_violation: "违规时的处理动作"
+    aliyun_block_message: "拦截提示消息"
+    aliyun_warn_message: "警告提示消息"
+    aliyun_moderation_delay: "审核请求延迟执行时间（秒）"
+    aliyun_auto_recheck_interval: "自动重新检查待审核内容的时间间隔（秒）"
+    aliyun_log_api_calls: "是否记录阿里云 API 调用日志"
+    aliyun_exempt_trust_level: "跳过审核的信任等级"
+    aliyun_exempt_groups: "跳过审核的用户组"
+    aliyun_review_after_flag: "标记后自动放入审核队列"
+
+  aliyun_moderation:
+    violation_message: "内容审核未通过：检测到可能的违规内容 (%{types})"
+    blocked_post: "您的帖子因可能包含违规内容已被系统拦截。"
+    flagged_for_review: "您的帖子已被标记，等待版主审核。"
+
+  moderation_queue:
+    aliyun_moderation:
+      title: "阿里云审核复查"
+      description: "此帖子被阿里云内容审核API标记"
