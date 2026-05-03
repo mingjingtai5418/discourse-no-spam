@@ -1,8 +1,6 @@
 # frozen_string_literal: true
 
-name "discourse-aliyun-moderation"
-version "1.0.0"
-engine_name "discourse_aliyun_moderation"
+PLUGIN_NAME = "discourse-aliyun-moderation"
 
 once :after_initialize do
   module ::DiscourseAliyunModeration
